@@ -67,11 +67,20 @@ def get_logs():
 # ------------------------------
 # CLEAR LOGS
 # ------------------------------
-@app.delete("/api/clear")
+@app.delete("/api/clear-logs")
 def clear_logs():
     with open(LOG_FILE, "w") as f:
         json.dump([], f)
     return {"message": "Logs cleared"}
+
+
+# ------------------------------
+# GET BLOCKED IPS
+# ------------------------------
+@app.get("/api/blocked")
+def get_blocked():
+    # Placeholder for blocked IPs logic
+    return {"blocked_ips": []}
 
 
 # ------------------------------

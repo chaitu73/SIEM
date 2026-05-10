@@ -6,7 +6,7 @@ from ai_analyst import generate_security_summary
 # -----------------------------
 # CONFIG
 # -----------------------------
-API_BASE = "https://siem-api.onrender.com"
+API_BASE = "http://localhost:8000"
 
 LOGS_URL = f"{API_BASE}/api/logs"
 CLEAR_URL = f"{API_BASE}/api/clear-logs"

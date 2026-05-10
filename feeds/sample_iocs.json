@@ -1,0 +1,23 @@
+[
+  {
+    "type": "ip",
+    "value": "185.220.101.45",
+    "confidence": 80,
+    "source": "AlienVault",
+    "first_seen": "2025-01-10"
+  },
+  {
+    "type": "domain",
+    "value": "malicious-login.com",
+    "confidence": 90,
+    "source": "OSINT",
+    "first_seen": "2025-02-01"
+  },
+  {
+    "type": "hash",
+    "value": "5f4dcc3b5aa765d61d8327deb882cf99",
+    "confidence": 70,
+    "source": "MISP",
+    "first_seen": "2024-12-20"
+  }
+]
